@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>TVControl: TV Remote App for Android TV, LG, Samsung and Roku</title>
+  <meta name="description" content="Use your Android phone as a remote for Android TV, Google TV, LG, Samsung and Roku TVs. D-pad, touchpad, typing and voice. Free, no ads, no account.">
+  <link rel="canonical" href="https://tvcontrol.tech/">
+  <meta name="theme-color" content="#07070d">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TVControl">
+  <meta property="og:title" content="TVControl: one phone remote for every TV in your home">
+  <meta property="og:description" content="A remote app for Android TV, Google TV, LG, Samsung and Roku TVs. Free, with no ads, no account and no tracking.">
+  <meta property="og:url" content="https://tvcontrol.tech/">
+  <meta property="og:image" content="https://tvcontrol.tech/assets/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TVControl on a phone, showing the D-pad, the touchpad and app shortcuts">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TVControl: one phone remote for every TV in your home">
+  <meta name="twitter:description" content="A remote app for Android TV, Google TV, LG, Samsung and Roku TVs. Free, with no ads, no account and no tracking.">
+  <meta name="twitter:image" content="https://tvcontrol.tech/assets/img/og.jpg">
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" href="/assets/img/icon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/noto-sans-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/noto-sans-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/img/remote.webp" as="image" type="image/webp">
+  <link rel="stylesheet" href="/assets/style.css?v=3">
+  <script>document.documentElement.classList.remove("no-js")</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "@id": "https://tvcontrol.tech/#app",
+        "name": "TVControl",
+        "alternateName": "TVControl TV Remote",
+        "description": "A remote app for Android phones that controls Android TV, Google TV, LG webOS, Samsung Tizen and Roku TVs over your home Wi-Fi. D-pad or touchpad, app shortcuts, typing and voice search. No ads, no account and no tracking.",
+        "operatingSystem": "Android 8.0 or later",
+        "applicationCategory": "UtilitiesApplication",
+        "url": "https://tvcontrol.tech/",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=app.juropolis.tvcontrol",
+        "installUrl": "https://play.google.com/store/apps/details?id=app.juropolis.tvcontrol",
+        "image": "https://tvcontrol.tech/assets/img/icon-512.png",
+        "screenshot": [
+          "https://tvcontrol.tech/assets/img/remote.webp",
+          "https://tvcontrol.tech/assets/img/touchpad.webp",
+          "https://tvcontrol.tech/assets/img/shortcuts.webp",
+          "https://tvcontrol.tech/assets/img/type.webp"
+        ],
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "publisher": { "@id": "https://tvcontrol.tech/#org" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://tvcontrol.tech/#org",
+        "name": "Juropolis",
+        "url": "https://juropolis.me/",
+        "email": "support@juropolis.me",
+        "sameAs": ["https://github.com/jurim007/tvcontrol"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://tvcontrol.tech/#site",
+        "url": "https://tvcontrol.tech/",
+        "name": "TVControl",
+        "publisher": { "@id": "https://tvcontrol.tech/#org" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Which TVs does TVControl work with?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Android TV and Google TV, LG webOS TVs (including webOS Hub TVs from other brands), Samsung Tizen TVs from 2016 and later, and Roku TVs and players." } },
+          { "@type": "Question", "name": "Is TVControl free?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every feature is free for everyone, with no ads. An optional one-time purchase removes the small support banner. It never unlocks or hides a feature." } },
+          { "@type": "Question", "name": "Does my phone need to be on the same Wi-Fi as the TV?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. TVControl talks to your TV directly over your home network, so your phone and TV must be on the same Wi-Fi." } },
+          { "@type": "Question", "name": "Do I need an account?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. There is no account, no sign-in and no analytics. Nothing goes through our servers." } },
+          { "@type": "Question", "name": "Does voice search work on every TV?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Voice search works with Android TV and Google TV. On other TVs the microphone button is hidden." } },
+          { "@type": "Question", "name": "Is there an iPhone version?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Not yet. TVControl is for Android phones and tablets." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="TVControl home">
+        <img src="/assets/img/icon-96.webp" width="32" height="32" alt="">
+        <span>TVControl</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#try">Try it</a>
+        <a href="#features">Features</a>
+        <a href="#tvs">TVs</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-small" href="https://play.google.com/store/apps/details?id=app.juropolis.tvcontrol" rel="noopener">Get the app</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="glow" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow rise" style="--d:0">
+            <span class="live-dot" aria-hidden="true"></span>
+            Free remote app for Android
+          </p>
+          <h1 class="rise" style="--d:1">One remote for every TV in your home.</h1>
+          <p class="lede rise" style="--d:2">
+            TVControl turns your Android phone into a remote for <strong>Android TV</strong>, <strong>Google TV</strong>,
+            <strong>LG</strong>, <strong>Samsung</strong> and <strong>Roku</strong>. No ads, no account, no tracking.
+          </p>
+          <div class="cta-row rise" style="--d:3">
+            <a class="play-btn" href="https://play.google.com/store/apps/details?id=app.juropolis.tvcontrol" rel="noopener">
+              <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M4.6 2.9 14 12l-9.4 9.1c-.4-.2-.6-.6-.6-1.1V4c0-.5.2-.9.6-1.1Z" fill="#00d7fe"/><path d="m17.3 8.8-2.8 2.7L5.3 2.6c.2-.1.5 0 .8.1l11.2 6.1Z" fill="#00f076"/><path d="M14.5 12.5 17.3 15.2 6.1 21.3c-.3.1-.6.2-.8.1l9.2-8.9Z" fill="#ff3a44"/><path d="m18.4 9.4 2.4 1.3c.9.5.9 1.8 0 2.3l-2.4 1.3-3-2.8 3-2.1Z" fill="#ffd400"/></svg>
+              <span><small>Get it on</small>Google Play</span>
+            </a>
+            <a class="ghost-btn" href="https://github.com/jurim007/tvcontrol" rel="noopener">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg>
+              Read the source
+            </a>
+          </div>
+          <ul class="promise rise" style="--d:4" aria-label="Promises">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg>Every feature free</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg>No ads</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.2 4.2L19 7"/></svg>No sign-in</li>
+          </ul>
+        </div>
+
+        <div class="hero-phones">
+          <figure class="phone phone-back phone-left">
+            <img src="/assets/img/touchpad-sm.webp" width="350" height="750" alt="The TVControl touchpad: swipe to move, tap to select">
+          </figure>
+          <figure class="phone phone-front">
+            <img src="/assets/img/remote.webp" width="700" height="1501" alt="The TVControl remote with a D-pad, eight app shortcuts, volume and channels" fetchpriority="high">
+          </figure>
+          <figure class="phone phone-back phone-right">
+            <img src="/assets/img/minimal-sm.webp" width="350" height="750" alt="A minimal TVControl layout with only the buttons you use">
+          </figure>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <ul class="brands reveal" aria-label="Works with">
+          <li>Android TV</li>
+          <li>Google TV</li>
+          <li>LG webOS</li>
+          <li>Samsung Tizen</li>
+          <li>Roku</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Interactive demo -->
+    <section class="section demo-section" id="try" aria-labelledby="try-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker">Try it here</p>
+          <h2 id="try-title">Go on, press something.</h2>
+          <p class="section-sub">This is the TVControl remote, working on a pretend TV. Hold an arrow and it speeds up the longer you hold, just like in the app.<span class="kb-hint"> Your keyboard's arrow keys work too.</span></p>
+        </header>
+
+        <div class="demo reveal" id="demo" tabindex="0" aria-label="Interactive remote demo. Use the arrow keys to move, Enter to select, Backspace to go back.">
+          <div class="tv" aria-hidden="true">
+            <div class="tv-screen">
+              <div class="tv-top">
+                <span class="tv-tab is-on">For you</span><span class="tv-tab">Movies</span><span class="tv-tab">Shows</span><span class="tv-tab">Apps</span>
+                <span class="tv-clock" id="tv-clock">20:30</span>
+              </div>
+              <p class="tv-row-title">Continue watching</p>
+              <div class="tv-grid" id="tv-grid"></div>
+              <div class="tv-focus" id="tv-focus"></div>
+              <div class="tv-player" id="tv-player">
+                <p class="tv-player-title" id="tv-player-title"></p>
+                <div class="tv-progress"><span></span></div>
+                <p class="tv-player-hint">Press Back to return</p>
+              </div>
+              <div class="tv-channel" id="tv-channel"><b id="tv-channel-num">4</b><span id="tv-channel-name">Nature</span></div>
+              <div class="tv-volume" id="tv-volume">
+                <svg viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6"/></svg>
+                <div class="tv-volume-bar"><span id="tv-volume-fill"></span></div>
+                <b id="tv-volume-num">12</b>
+              </div>
+            </div>
+            <div class="tv-stand"></div>
+          </div>
+
+          <div class="remote" role="group" aria-label="Remote">
+            <div class="mode-switch" role="tablist" aria-label="Navigation mode">
+              <button type="button" role="tab" aria-selected="true" class="mode is-on" data-mode="dpad">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3h5v6.5H21v5h-6.5V21h-5v-6.5H3v-5h6.5z"/></svg>D-pad
+              </button>
+              <button type="button" role="tab" aria-selected="false" class="mode" data-mode="pad">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13V5.5a1.5 1.5 0 0 1 3 0V12l4.2.9a2 2 0 0 1 1.5 2.3L18 20H10.5l-3.8-4.6a1.4 1.4 0 0 1 2-2z"/></svg>Touchpad
+              </button>
+            </div>
+
+            <div class="remote-mid">
+              <div class="rocker" aria-label="Volume">
+                <button type="button" class="key" data-key="volup" aria-label="Volume up"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+                <svg class="rocker-label" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6"/></svg>
+                <button type="button" class="key" data-key="voldown" aria-label="Volume down"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+              </div>
+
+              <div class="nav-area">
+                <div class="dpad" id="dpad">
+                  <button type="button" class="key arrow up" data-key="up" aria-label="Up"><svg viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></svg></button>
+                  <button type="button" class="key arrow left" data-key="left" aria-label="Left"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+                  <button type="button" class="key ok" data-key="ok" aria-label="OK">OK</button>
+                  <button type="button" class="key arrow right" data-key="right" aria-label="Right"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+                  <button type="button" class="key arrow down" data-key="down" aria-label="Down"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+                </div>
+                <div class="touchpad" id="touchpad" hidden>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13V5.5a1.5 1.5 0 0 1 3 0V12l4.2.9a2 2 0 0 1 1.5 2.3L18 20H10.5l-3.8-4.6a1.4 1.4 0 0 1 2-2z"/></svg>
+                  <p>Swipe and hold to repeat</p>
+                  <small>Tap to select</small>
+                  <span class="trail" id="trail"></span>
+                </div>
+              </div>
+
+              <div class="rocker" aria-label="Channels">
+                <button type="button" class="key" data-key="chup" aria-label="Channel up"><svg viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></svg></button>
+                <span class="rocker-text" aria-hidden="true">CH</span>
+                <button type="button" class="key" data-key="chdown" aria-label="Channel down"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+              </div>
+            </div>
+
+            <div class="remote-row">
+              <button type="button" class="key round" data-key="back" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+              <button type="button" class="key round" data-key="home" aria-label="Home"><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-5.5v-5.5h-5V20H4z"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature tour -->
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker">Features</p>
+          <h2 id="features-title">Everything your TV remote does. Then some.</h2>
+        </header>
+
+        <div class="tour">
+          <div class="tour-phone" aria-hidden="true">
+            <figure class="phone">
+              <img class="is-on" data-step="0" src="/assets/img/touchpad.webp" width="700" height="1501" alt="" loading="lazy">
+              <img data-step="1" src="/assets/img/shortcuts.webp" width="700" height="1501" alt="" loading="lazy">
+              <img data-step="2" src="/assets/img/type.webp" width="700" height="1501" alt="" loading="lazy">
+              <img data-step="3" src="/assets/img/layout.webp" width="700" height="1501" alt="" loading="lazy">
+              <img data-step="4" src="/assets/img/tvs.webp" width="700" height="1501" alt="" loading="lazy">
+            </figure>
+          </div>
+
+          <ol class="tour-steps">
+            <li class="step" data-step="0">
+              <span class="step-num">01</span>
+              <h3>Tap a D-pad, or swipe a touchpad</h3>
+              <p>Use the classic arrows, or swipe anywhere on a touchpad. Hold to keep moving. Tap OK to select, or hold it for a long press, just like the TV's own remote.</p>
+              <img class="step-shot" src="/assets/img/touchpad-sm.webp" width="350" height="750" alt="The TVControl touchpad" loading="lazy">
+            </li>
+            <li class="step" data-step="1">
+              <span class="step-num">02</span>
+              <h3>Your apps, one tap away</h3>
+              <p>Up to eight shortcuts for each TV, with real app logos. Type an app's name and pick it from the suggestions, use your own picture, and drag to reorder.</p>
+              <img class="step-shot" src="/assets/img/shortcuts-sm.webp" width="350" height="750" alt="Editing the TV app shortcuts in TVControl" loading="lazy">
+            </li>
+            <li class="step" data-step="2">
+              <span class="step-num">03</span>
+              <h3>Type with your phone's keyboard</h3>
+              <p>No more picking letters one by one with arrow keys. Type a search, paste a link, or hold delete to clear it fast. On Android TV and Google TV, search with your voice too.</p>
+              <img class="step-shot" src="/assets/img/type-sm.webp" width="350" height="750" alt="Typing on the TV from the phone's keyboard" loading="lazy">
+            </li>
+            <li class="step" data-step="3">
+              <span class="step-num">04</span>
+              <h3>Show only what you use</h3>
+              <p>Turn volume, channels, Mute, Source, Type, shortcuts or the mic on and off. The remote always fits on one screen and never scrolls, even on small phones.</p>
+              <img class="step-shot" src="/assets/img/layout-sm.webp" width="350" height="750" alt="The Remote layout settings in TVControl" loading="lazy">
+            </li>
+            <li class="step" data-step="4">
+              <span class="step-num">05</span>
+              <h3>Every TV, one tap apart</h3>
+              <p>Save all the TVs in your home and switch between them in a tap. Each one keeps its own layout and shortcuts. If a TV gets a new address, TVControl finds it again on its own.</p>
+              <img class="step-shot" src="/assets/img/tvs-sm.webp" width="350" height="750" alt="Switching between saved TVs in TVControl" loading="lazy">
+            </li>
+          </ol>
+          <div class="tour-dots" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Small details -->
+    <section class="section details-section" aria-labelledby="details-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker">The little things</p>
+          <h2 id="details-title">Small things you feel every evening.</h2>
+        </header>
+        <ul class="details">
+          <li class="reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M19.5 8v4M4.5 9v2"/></svg>
+            <h3>Your phone's volume keys</h3>
+            <p>Change the TV's volume with the buttons on the side of your phone.</p>
+          </li>
+          <li class="reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7.5v9M12 5v14M15 7.5v9M6 10v4M18 10v4"/></svg>
+            <h3>Feels right in the hand</h3>
+            <p>Taps, holds, swipes and toggles each have their own light vibration.</p>
+          </li>
+          <li class="reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>
+            <h3>Keep screen on</h3>
+            <p>If you like, the phone won't lock while you watch. The remote gently dims until you touch it.</p>
+          </li>
+          <li class="reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg>
+            <h3>Voice search</h3>
+            <p>Talk into your phone to search on Android TV and Google TV.</p>
+          </li>
+          <li class="reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.4-6.4L21 8M21 3.5V8h-4.5M21 12a9 9 0 0 1-15.4 6.4L3 16M3 20.5V16h4.5"/></svg>
+            <h3>Survives router restarts</h3>
+            <p>When your TV gets a new address, TVControl finds it again and keeps its pairing.</p>
+          </li>
+          <li class="reveal">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M10.6 5.1A9.7 9.7 0 0 1 12 5c5 0 8.5 4.5 9.5 7a13 13 0 0 1-2.6 3.7M6.6 6.6C4.4 8 3 10.2 2.5 12c1 2.5 4.5 7 9.5 7 1.8 0 3.4-.6 4.8-1.5"/></svg>
+            <h3>Only what works</h3>
+            <p>Buttons a TV can't use are hidden, so you never press something that does nothing.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Supported TVs -->
+    <section class="section" id="tvs" aria-labelledby="tvs-title">
+      <div class="wrap narrow">
+        <header class="section-head reveal">
+          <p class="kicker">Supported TVs</p>
+          <h2 id="tvs-title">Pair once. It remembers.</h2>
+          <p class="section-sub">Your phone and TV just need to be on the same Wi-Fi. TVControl finds TVs by itself, or you can add one by its IP address.</p>
+        </header>
+        <div class="tv-list">
+          <article class="tv-item reveal">
+            <h3>Android TV and Google TV</h3>
+            <p class="how">Type the code shown on your TV.</p>
+            <p>Everything works, including voice search and holding OK. Sony, TCL, Hisense, Philips, Xiaomi, Chromecast with Google TV and more.</p>
+          </article>
+          <article class="tv-item reveal">
+            <h3>LG webOS</h3>
+            <p class="how">Accept the request on your TV.</p>
+            <p>Includes webOS Hub TVs from other brands. No voice search, and apps with their own keyboard, such as YouTube, don't take typing.</p>
+          </article>
+          <article class="tv-item reveal">
+            <h3>Samsung Tizen</h3>
+            <p class="how">Accept the request on your TV.</p>
+            <p>Samsung smart TVs from 2016 and later. No voice search, and text can't be deleted from the phone.</p>
+          </article>
+          <article class="tv-item reveal">
+            <h3>Roku</h3>
+            <p class="how">No pairing. It just connects.</p>
+            <p>Roku TVs, sticks and boxes. Sticks and boxes can't control the TV's power or volume, so those buttons are hidden.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy and source -->
+    <section class="section privacy" id="privacy" aria-labelledby="privacy-title">
+      <div class="wrap privacy-grid">
+        <div class="reveal">
+          <p class="kicker">Private by design</p>
+          <h2 id="privacy-title">Your phone talks to your TV. That's it.</h2>
+          <p class="section-sub">TVControl connects to your TVs directly over your home Wi-Fi. Nothing goes through our servers. There's no account, no sign-in, no ads and no analytics. The mic only listens after you tap it, and the audio goes straight to your TV.</p>
+        </div>
+        <a class="source-card reveal" href="https://github.com/jurim007/tvcontrol" rel="noopener">
+          <span class="code" aria-hidden="true"><span class="c">// In short</span>
+<span class="k">fun</span> <span class="f">send</span>(command: <span class="t">RemoteCommand</span>) {
+    tv.<span class="f">press</span>(command)  <span class="c">// your Wi-Fi only</span>
+}</span>
+          <span class="source-text">
+            <strong>The source code is public</strong>
+            Don't take our word for it. Every line of TVControl is on GitHub for anyone to read.
+            <span class="arrow-link">jurim007/tvcontrol <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Free -->
+    <section class="section free" aria-labelledby="free-title">
+      <div class="wrap narrow free-inner reveal">
+        <h2 id="free-title">Every feature is free.<br><span>For everyone.</span></h2>
+        <p class="section-sub">A small banner asks for support, and you can close it any time. If you like the app, an optional one-time purchase removes it for good. It never unlocks or hides a feature.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap narrow">
+        <header class="section-head reveal">
+          <p class="kicker">Questions</p>
+          <h2 id="faq-title">Good to know</h2>
+        </header>
+        <div class="faq reveal">
+          <details>
+            <summary>Which TVs does TVControl work with?</summary>
+            <div class="answer"><div><p>Android TV and Google TV, LG webOS TVs (including webOS Hub TVs from other brands), Samsung Tizen TVs from 2016 and later, and Roku TVs and players.</p></div></div>
+          </details>
+          <details>
+            <summary>Does my phone need to be on the same Wi-Fi?</summary>
+            <div class="answer"><div><p>Yes. TVControl talks to your TV directly over your home network, so the phone and the TV must be on the same Wi-Fi.</p></div></div>
+          </details>
+          <details>
+            <summary>Is it really free?</summary>
+            <div class="answer"><div><p>Yes. Every feature is free, with no ads. An optional one-time purchase removes the small support banner, and that's all it does.</p></div></div>
+          </details>
+          <details>
+            <summary>Does voice search work on every TV?</summary>
+            <div class="answer"><div><p>Voice search works with Android TV and Google TV. On other TVs the mic button is hidden.</p></div></div>
+          </details>
+          <details>
+            <summary>Is there an iPhone version?</summary>
+            <div class="answer"><div><p>Not yet. TVControl is for Android phones and tablets running Android 8.0 or later.</p></div></div>
+          </details>
+          <details>
+            <summary>My TV isn't found. What now?</summary>
+            <div class="answer"><div><p>Check that the TV is on and on the same Wi-Fi as your phone, then add it by its IP address. You'll find the address in the TV's network settings. Still stuck? Email <a href="mailto:support@juropolis.me">support@juropolis.me</a> with your TV's brand and model.</p></div></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final call -->
+    <section class="section final" aria-labelledby="final-title">
+      <div class="wrap final-inner reveal">
+        <img class="final-icon" src="/assets/img/icon-192.png" width="96" height="96" alt="TVControl app icon" loading="lazy">
+        <h2 id="final-title">Lost the remote again?<br>You've got your phone.</h2>
+        <a class="play-btn" href="https://play.google.com/store/apps/details?id=app.juropolis.tvcontrol" rel="noopener">
+          <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M4.6 2.9 14 12l-9.4 9.1c-.4-.2-.6-.6-.6-1.1V4c0-.5.2-.9.6-1.1Z" fill="#00d7fe"/><path d="m17.3 8.8-2.8 2.7L5.3 2.6c.2-.1.5 0 .8.1l11.2 6.1Z" fill="#00f076"/><path d="M14.5 12.5 17.3 15.2 6.1 21.3c-.3.1-.6.2-.8.1l9.2-8.9Z" fill="#ff3a44"/><path d="m18.4 9.4 2.4 1.3c.9.5.9 1.8 0 2.3l-2.4 1.3-3-2.8 3-2.1Z" fill="#ffd400"/></svg>
+          <span><small>Get it on</small>Google Play</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <a class="sticky-cta" id="sticky-cta" href="https://play.google.com/store/apps/details?id=app.juropolis.tvcontrol" rel="noopener" aria-label="Get TVControl on Google Play">
+    <img src="/assets/img/icon-96.webp" width="40" height="40" alt="">
+    <span class="sticky-text"><strong>TVControl</strong><small>Free · No ads · No sign-in</small></span>
+    <span class="sticky-btn">Get it</span>
+  </a>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="/"><img src="/assets/img/icon-96.webp" width="28" height="28" alt=""><span>TVControl</span></a>
+        <p>© 2026 <a href="https://juropolis.me/">Juropolis</a></p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="https://play.google.com/store/apps/details?id=app.juropolis.tvcontrol" rel="noopener">Google Play</a>
+        <a href="https://github.com/jurim007/tvcontrol" rel="noopener">Source code</a>
+        <a href="/privacy/">Privacy policy</a>
+        <a href="mailto:support@juropolis.me">support@juropolis.me</a>
+      </nav>
+      <p class="disclaimer">TVControl is an independent app and isn't affiliated with or endorsed by Google, LG, Samsung, Roku or any streaming service. Their names belong to their owners. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+    </div>
+  </footer>
+
+  <script src="/assets/main.js?v=3" defer></script>
+</body>
+</html>
