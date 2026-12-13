@@ -31,7 +31,7 @@
   <link rel="preload" href="/assets/fonts/noto-sans-bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/noto-sans-regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/img/remote.webp" as="image" type="image/webp">
-  <link rel="stylesheet" href="/assets/style.css?v=3">
+  <link rel="stylesheet" href="/assets/style.css?v=4">
   <script>document.documentElement.classList.remove("no-js")</script>
 
   <script type="application/ld+json">
@@ -57,22 +57,22 @@
           "https://tvcontrol.tech/assets/img/type.webp"
         ],
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "publisher": { "@id": "https://tvcontrol.tech/#org" }
+        "sameAs": ["https://github.com/jurim007/tvcontrol"],
+        "publisher": { "@id": "https://juropolis.me/#org" }
       },
       {
         "@type": "Organization",
-        "@id": "https://tvcontrol.tech/#org",
+        "@id": "https://juropolis.me/#org",
         "name": "Juropolis",
         "url": "https://juropolis.me/",
-        "email": "support@juropolis.me",
-        "sameAs": ["https://github.com/jurim007/tvcontrol"]
+        "email": "support@juropolis.me"
       },
       {
         "@type": "WebSite",
         "@id": "https://tvcontrol.tech/#site",
         "url": "https://tvcontrol.tech/",
         "name": "TVControl",
-        "publisher": { "@id": "https://tvcontrol.tech/#org" }
+        "publisher": { "@id": "https://juropolis.me/#org" }
       },
       {
         "@type": "FAQPage",
@@ -125,7 +125,7 @@
             <span class="live-dot" aria-hidden="true"></span>
             Free remote app for Android
           </p>
-          <h1 class="rise" style="--d:1">One remote for every TV in your home.</h1>
+          <h1 class="rise" style="--d:1">One remote app for every TV in your home.</h1>
           <p class="lede rise" style="--d:2">
             TVControl turns your Android phone into a remote for <strong>Android TV</strong>, <strong>Google TV</strong>,
             <strong>LG</strong>, <strong>Samsung</strong> and <strong>Roku</strong>. No ads, no account, no tracking.
@@ -365,21 +365,25 @@
             <h3>Android TV and Google TV</h3>
             <p class="how">Type the code shown on your TV.</p>
             <p>Everything works, including voice search and holding OK. Sony, TCL, Hisense, Philips, Xiaomi, Chromecast with Google TV and more.</p>
+            <p class="tv-link"><a href="/android-tv/">Android TV remote app details</a><a href="/google-tv/">Google TV remote app details</a></p>
           </article>
           <article class="tv-item reveal">
             <h3>LG webOS</h3>
             <p class="how">Accept the request on your TV.</p>
             <p>Includes webOS Hub TVs from other brands. No voice search, and apps with their own keyboard, such as YouTube, don't take typing.</p>
+            <p class="tv-link"><a href="/lg/">LG TV remote app details</a></p>
           </article>
           <article class="tv-item reveal">
             <h3>Samsung Tizen</h3>
             <p class="how">Accept the request on your TV.</p>
             <p>Samsung smart TVs from 2016 and later. No voice search, and text can't be deleted from the phone.</p>
+            <p class="tv-link"><a href="/samsung/">Samsung TV remote app details</a></p>
           </article>
           <article class="tv-item reveal">
             <h3>Roku</h3>
             <p class="how">No pairing. It just connects.</p>
             <p>Roku TVs, sticks and boxes. Sticks and boxes can't control the TV's power or volume, so those buttons are hidden.</p>
+            <p class="tv-link"><a href="/roku/">Roku remote app details</a></p>
           </article>
         </div>
       </div>
@@ -482,10 +486,18 @@
         <a href="/privacy/">Privacy policy</a>
         <a href="mailto:support@juropolis.me">support@juropolis.me</a>
       </nav>
+      <nav class="footer-links footer-tvs" aria-label="Supported TVs">
+        <span class="footer-label">Supported TVs</span>
+        <a href="/samsung/">Samsung TV remote app</a>
+        <a href="/lg/">LG TV remote app</a>
+        <a href="/roku/">Roku remote app</a>
+        <a href="/android-tv/">Android TV remote app</a>
+        <a href="/google-tv/">Google TV remote app</a>
+      </nav>
       <p class="disclaimer">TVControl is an independent app and isn't affiliated with or endorsed by Google, LG, Samsung, Roku or any streaming service. Their names belong to their owners. Google Play and the Google Play logo are trademarks of Google LLC.</p>
     </div>
   </footer>
 
-  <script src="/assets/main.js?v=3" defer></script>
+  <script src="/assets/main.js?v=4" defer></script>
 </body>
 </html>
