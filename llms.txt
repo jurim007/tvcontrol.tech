@@ -1,0 +1,11 @@
+# TVControl
+> Free Android app that turns your phone into a remote for Android TV, Google TV, LG webOS, Samsung Tizen (2016+) and Roku. No ads, no account, no tracking.
+
+- [Home](https://tvcontrol.tech/)
+- [Samsung TV remote app](https://tvcontrol.tech/samsung/)
+- [LG TV remote app](https://tvcontrol.tech/lg/)
+- [Roku remote app](https://tvcontrol.tech/roku/)
+- [Android TV remote app](https://tvcontrol.tech/android-tv/)
+- [Google TV remote app](https://tvcontrol.tech/google-tv/)
+- [Privacy policy](https://tvcontrol.tech/privacy/)
+- [Google Play](https://play.google.com/store/apps/details?id=app.juropolis.tvcontrol)
